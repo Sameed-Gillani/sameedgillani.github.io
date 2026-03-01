@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<canvas id="stars-canvas"></canvas>
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon"><img src="images/profile.jpg" alt="Sameed Gillani" /></div>
+    Sameed Gillani
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="profile.html">Profile</a></li>
+    <li><a href="gallery.html" class="active">Gallery</a></li>
+    <li><a href="career.html">Career</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="contact.html" class="nav-cta">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="page-wrapper">
+  <section class="page-hero">
+    <div class="galaxy-bg"></div>
+    <span class="page-hero-eyebrow">Moments &amp; Memories</span>
+    <h1 class="page-hero-title">MY <span class="accent">GALLERY</span></h1>
+   
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="section">
+    <div class="gallery-filters">
+      <button class="filter-btn active">All</button>
+      <button class="filter-btn">Projects</button>
+      <button class="filter-btn">Events</button>
+      <button class="filter-btn">Hobbies</button>
+      <button class="filter-btn">Travel</button>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item wide">
+        <div class="gallery-inner"><img src="IOFS.jpeg" alt="International Olympiad on Financial Security 2025" /></div>
+        <div class="gallery-overlay">
+          <div class="gallery-caption">International Olympiad on Financial Security 2025<small>Krasnoyarsk, Russia · September 2025</small></div>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="gallery-inner"><img src="Arshad.jpeg" alt="Margalla Hills Hike" /></div>
+        <div class="gallery-overlay">
+          <div class="gallery-caption">Russian Volunteer<small>Артемий· Krasnoyarsk</small></div>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="gallery-inner"><img src="Kremlin.jpeg" alt="Late Night Coding" /></div>
+        <div class="gallery-overlay">
+          <div class="gallery-caption">Kremlin<small>Red Square · Moscow</small></div>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="gallery-inner"><img src="certificate.jpeg" alt="Tech Community Meetup" /></div>
+        <div class="gallery-overlay">
+          <div class="gallery-caption">Certificate of Appreciation<small>Fast Nuces · Islamabad</small></div>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="gallery-inner"><img src="Ceremony.jpeg" alt="UI Design Session" /></div>
+        <div class="gallery-overlay">
+          <div class="gallery-caption">Certificate Distribution Ceremony<small>Fast Nuces · Islamabad</small></div>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="gallery-inner"><img src="hiking.jpeg" alt="Study Sessions" /></div>
+        <div class="gallery-overlay">
+          <div class="gallery-caption">Margalla Hills Hike<small>Islamabad · Weekend Adventure</small></div>
+        </div>
+      </div>
+
+      <div class="gallery-item wide">
+        <div class="gallery-inner"><img src="football.jpeg" alt="Project Launch Day" /></div>
+        <div class="gallery-overlay">
+          <div class="gallery-caption">Football<small>Naval Anchorage Sports Club · Weekly football</small></div>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="gallery-inner"><img src="snooker.jpeg" alt="Sports & Recreation" /></div>
+        <div class="gallery-overlay">
+          <div class="gallery-caption">Snooker<small>Rack n Roll · Weekly snooker</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="footer-logo">Sameed Gillani</div>
+    <p class="footer-text">© 2026 Sameed Gillani. All rights reserved.</p>
+    <nav class="footer-nav">
+      <a href="index.html">Home</a><a href="profile.html">Profile</a><a href="gallery.html">Gallery</a>
+      <a href="career.html">Career</a><a href="projects.html">Projects</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a>
+    </nav>
+  </footer>
+</div>
+
+<script src="stars.js"></script>
+<script>
+  document.getElementById('hamburger').addEventListener('click',()=>document.getElementById('navLinks').classList.toggle('mobile-open'));
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>

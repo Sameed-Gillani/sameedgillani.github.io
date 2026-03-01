@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<canvas id="stars-canvas"></canvas>
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon"><img src="images/profile.jpg" alt="Sameed Gillani" /></div>
+    Sameed Gillani
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="profile.html">Profile</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="career.html">Career</a></li>
+    <li><a href="projects.html" class="active">Projects</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="contact.html" class="nav-cta">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="page-wrapper">
+  <section class="page-hero">
+    <div class="galaxy-bg"></div>
+    <span class="page-hero-eyebrow">What I've Built</span>
+    <h1 class="page-hero-title">MY <span class="accent">PROJECTS</span></h1>
+    
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="section">
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-thumbnail pt-1"><span style="position:relative;z-index:2;">🛒</span></div>
+        <div class="project-body">
+          <div class="project-tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span></div>
+          <h3 class="project-title">ShopNow — E-Commerce Platform</h3>
+          <p class="project-desc">Full-stack e-commerce app with product listings, cart, user authentication, and an admin dashboard. React frontend with Node/Express backend.</p>
+          <div class="project-links">
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-thumbnail pt-2"><span style="position:relative;z-index:2;">🤖</span></div>
+        <div class="project-body">
+          <div class="project-tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">OpenAI API</span></div>
+          <h3 class="project-title">AskBot — AI Chat Assistant</h3>
+          <p class="project-desc">Conversational AI chatbot powered by OpenAI's API. Multi-turn conversations, persistent chat history, and markdown rendering.</p>
+          <div class="project-links">
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-thumbnail pt-3"><span style="position:relative;z-index:2;">📊</span></div>
+        <div class="project-body">
+          <div class="project-tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Matplotlib</span></div>
+          <h3 class="project-title">DataSight — Analytics Dashboard</h3>
+          <p class="project-desc">Data analysis and visualization tool that processes CSV datasets and generates interactive charts and insights via a Flask web interface.</p>
+          <div class="project-links">
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-thumbnail pt-4"><span style="position:relative;z-index:2;">🎮</span></div>
+        <div class="project-body">
+          <div class="project-tags"><span class="tag">Python</span><span class="tag">Pygame</span></div>
+          <h3 class="project-title">PixelRun — 2D Platformer Game</h3>
+          <p class="project-desc">Retro-style 2D side-scrolling platformer with multiple levels, enemies, collectibles, and a local high-score system. Built with Python and Pygame.</p>
+          <div class="project-links">
+           
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-thumbnail pt-5"><span style="position:relative;z-index:2;">🏥</span></div>
+        <div class="project-body">
+          <div class="project-tags"><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span><span class="tag">SQL</span></div>
+          <h3 class="project-title">MedTrack — Hospital Management</h3>
+          <p class="project-desc">Web-based hospital management system for managing patients, appointments, and medical records with role-based access control.</p>
+          <div class="project-links">
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-thumbnail pt-6"><span style="position:relative;z-index:2;">✅</span></div>
+        <div class="project-body">
+          <div class="project-tags"><span class="tag">HTML/CSS</span><span class="tag">Vanilla JS</span></div>
+          <h3 class="project-title">TaskFlow — Productivity App</h3>
+          <p class="project-desc">Minimalist Kanban-style task manager with drag-and-drop, local storage persistence, and color-coded priorities. Built from scratch — no frameworks.</p>
+          <div class="project-links">
+           
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-logo">Sameed Gillani</div>
+    <p class="footer-text">© 2026 Sameed Gillani. All rights reserved.</p>
+    <nav class="footer-nav">
+      <a href="index.html">Home</a><a href="profile.html">Profile</a><a href="gallery.html">Gallery</a>
+      <a href="career.html">Career</a><a href="projects.html">Projects</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a>
+    </nav>
+  </footer>
+</div>
+<script src="stars.js"></script>
+<script>document.getElementById('hamburger').addEventListener('click',()=>document.getElementById('navLinks').classList.toggle('mobile-open'));</script>
+</body>
+</html>
